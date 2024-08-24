@@ -38,7 +38,7 @@ Ermöglicht es den Spielern, ihre Schläger mit der Tastatur nach oben und unten
 #### Soundeffekte 
 Unterstützen das Spielerlebnis durch akustisches Feedback, z.B. beim Aufprall des Balls oder beim Punktgewinn.
 Spielregeln und Logik: Diese Komponente definiert die Regeln des Spiels, z.B. wie Punkte erzielt werden, wann das Spiel endet und wann der Aufschlag wechselt.
-####Grafische Benutzeroberfläche (GUI)
+#### Grafische Benutzeroberfläche (GUI)
 Zeigt den Punktestand, die Schläger, den Ball und das Spielfeld an. Die GUI sorgt für eine ansprechende visuelle Darstellung des Spiels.
 
 ### 5. Reflexion und Schlussfolgerungen
@@ -64,5 +64,9 @@ In einer GitLab : https://github.com/mbouro/game-pingpong.git
 Farbe in dem Spiel.
 
 Änderung der Steuerung des Schlägers von Maus- auf Tastatursteuerung.
+
+Screenshot des laufenden Spiels
+
+![screenshot](https://github.com/user-attachments/assets/c8c42e89-75ea-4f1a-9f91-1a7a3fe2c283)
 
 
